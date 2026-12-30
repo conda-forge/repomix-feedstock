@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.19.0"
+  version: "1.20.0"
 
 package:
   name: repomix
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/repomix/-/repomix-${{ version }}.tgz
-  sha256: e5504ac6a3e1729b27b78efa8e7f15c468bda64c5aad533566666e3d95ccc064
+  sha256: 9785195b069db16c3783b7ad9f44d968c0897573bf6abdd9e3d158ca1a8dcf33
 
 build:
   number: 0
